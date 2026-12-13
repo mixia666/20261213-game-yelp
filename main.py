@@ -12,7 +12,7 @@ MAX_CHARS = 199
 
 LINE = (
     "★☆☆☆☆ He skipped my tragic backstory, looted my mother's grave for "
-    "3 gold, then died to the same tutorial slime 14 times — would not "
+    "3 gold, then died to the same tutorial slime 14 times: would not "
     "be controlled again.\n"
 )
 
